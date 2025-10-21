@@ -1,0 +1,274 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  common-parts
+  ----------------
+*/
+
+// カテゴリ
+.cat {
+  display: inline-block;
+  text-align: center;
+  line-height: 1.4;
+  font-size: 14px;
+  padding: 5px 15px;
+  color: #fff;
+  border: 1px solid #0F218B;
+  background: #0F218B;
+  @media #{vars.$sp} {
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+  &:not(:last-child) {
+    margin-right: 10px;
+    @media #{vars.$sp} {
+      margin-right: 5px;
+    }
+  }
+  &.bgB {
+    background: #009DD8;
+    border: 1px solid #009DD8;
+  }
+}
+
+// 日付
+.time {
+  display: inline-block;
+  font-size: 14px;
+  @media #{vars.$sp} {
+    font-size: 12px;
+  }
+}
+
+
+
+// 吹き出し（ボタン等）
+.speech {
+  text-align: center;
+  span {
+    display: inline-block;
+    margin-bottom: 10px;
+    line-height: 1.3;
+    font-size: 18px;
+    font-weight: 700;
+    position: relative;
+    @media #{vars.$sp} {
+      font-size: 13px;
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      left: -1.5em;
+      bottom: 10px;
+      display: inline-block;
+      margin-right: 3px;
+      width: 20px;
+      height: 1px;
+      background-color: #333;
+      transform: rotate(60deg);
+      vertical-align: 0.3em;
+      @media #{vars.$sp} {
+        width: 15px;
+      }
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      right: -1.5em;
+      bottom: 10px;
+      display: inline-block;
+      margin-left: 3px;
+      width: 20px;
+      height: 1px;
+      background-color: #333;
+      transform: rotate(-60deg);
+      vertical-align: 0.3em;
+      @media #{vars.$sp} {
+        width: 15px;
+      }
+    }
+    &.cW {
+      color: #fff;
+      &::before {
+        background-color: #fff;
+      }
+      &::after {
+        background-color: #fff;
+      }
+    }
+  }
+}
+
+// マーカーライン
+.marker {
+  background-image: linear-gradient(to bottom, transparent 60%, #FFF826 60%);
+}
+
+
+// カテゴリで探す
+.catSearch {
+  margin-bottom: 30px;
+  @media #{vars.$sp} {
+    margin-bottom: 15px;
+  }
+  &__list {
+    li {
+      a {
+        display: block;
+        position: relative;
+        padding: 10px 0 10px 40px;
+        border-bottom: 1px solid #DDDDDD;
+        &::before {
+          content: " ";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 15px;
+          margin: auto;
+          width: 6px;
+          height: 6px;
+          border: 1px solid;
+          border-color: #111 #111 transparent transparent;
+          transform: rotate(45deg);
+          transition: all .3s;
+        }
+        &:hover {
+          opacity: 1;
+          background: #0D5BAB;
+          color: #fff;
+          &::before {
+            left: 20px;
+            border-color: #fff #fff transparent transparent;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+// 資料のスライダー
+.wp-slick {
+  width: 85%;
+  margin: 0 auto 30px;
+  .slick-arrow {
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+    &::before{
+      content: "";
+      width: 42px;
+      height: 42px;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+  .slick-next,
+  .slick-prev {
+    transform: none;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+  }
+
+  .slick-next {
+    right: -60px;
+    &::before{
+      background: url("../img/slick/arrow_r.svg") 50% / contain no-repeat;
+    }
+    @media #{vars.$sp} {
+      right: -40px;
+    }
+  }
+
+  .slick-prev {
+    left: -60px;
+    &::before{
+      background: url("../img/slick/arrow_l.svg") 50% / contain no-repeat;
+    }
+    @media #{vars.$sp} {
+      left: -40px;
+    }
+  }
+}
+
+// 記事監修者
+.writer {
+  &__ttl {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: .01em;
+    color: #070707;
+    border-bottom: 2px solid #6785c1;
+    margin-bottom: 15px;
+    padding: 5px 0 5px 50px;
+    position: relative;
+    @media #{vars.$sp} {
+      font-size: 16px;
+      padding: 5px 0 5px 40px;
+    }
+    &::before {
+      content: " ";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      width: 30px;
+      height: 30px;
+      background: url("../img/common/icon-writer.png") 50% / contain no-repeat;
+      @media #{vars.$sp} {
+        width: 20px;
+        height: 20px;
+      }
+    }
+  }
+  .card {
+    margin: 40px 0;
+    border: 2px solid #6785c1;
+    background: #fff;
+    border-radius: 20px;
+    padding: 15px 15px 15px 20px;
+    @media #{vars.$sp} {
+      padding: 15px;
+      border: 3px solid #6785c1;
+      margin: 20px 0;
+    }
+    &__img {
+      width: 15%;
+      @media #{vars.$sp} {
+        width: 85%;
+        margin: 0 auto 15px;
+      }
+      img {
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+    }
+    &__box {
+      width: calc(100% - 15% - 20px);
+      transition: all .3s;
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      &--ttl {
+        font-size: 15px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        @media #{vars.$sp} {
+          font-size: 14px;
+        }
+      }
+      &--txt {
+        font-size: 14px;
+        font-weight: normal;
+        @media #{vars.$sp} {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}
+

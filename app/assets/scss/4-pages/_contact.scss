@@ -1,0 +1,18 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  contact
+  ----------------
+*/
+
+.contact {
+
+  .hero-m {
+    background: url("../img/contact/bg-hero.webp") 80% 50% / cover no-repeat;
+  }
+
+  .form form .aptoenq_question:nth-child(4) .aptoenq_qa {
+    gap: 15px;
+  }
+
+}

@@ -1,0 +1,223 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="arc-catalog bg-G">
+
+  <section class="hero-m core">
+    <div class="containers">
+      <div class="hero-m__box">
+        <h1 class="ttl-primary-lower">製品資料</h1>
+        <div class="hero-m__box--lead">製品の特長や使用例などをまとめた資料が<br class="sp-only">ダウンロードできますので是非ご覧ください。</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="containers pb0">
+      <h2 class="ttl-secondary non">絞り込み検索</h2>
+      <form class="sort">
+        <dl class="flex fS chip">
+          <dt>目的別：</dt>
+          <dd>
+            <ul class="flex fS gap20 search-box">
+              <li><label><input type="checkbox" name="aim" value="guidance"><span class="cat">ガイダンス</span></label></li>
+              <li><label><input type="checkbox" name="aim" value="technical"><span class="cat">テクニカルガイド</span></label></li>
+              <li><label><input type="checkbox" name="aim" value="catalog"><span class="cat">カタログ</span></label></li>
+              <li><label><input type="checkbox" name="aim" value="cad"><span class="cat">CADデータ</span></label></li>
+              <li><label><input type="checkbox" name="aim" value="instructions"><span class="cat">取扱説明書</span></label></li>
+              <li><label><input type="checkbox" name="aim" value="driver"><span class="cat">サンプルプログラム/USBドライバ</span></label></li>
+              <li><label><input type="checkbox" name="aim" value="materials"><span class="cat">製品紹介資料</span></label></li>
+            </ul>
+          </dd>
+        </dl>
+        <dl class="flex fS chip">
+          <dt>製品別：</dt>
+          <dd>
+            <ul class="flex fS gap20 search-box">
+              <li><label><input type="checkbox" name="pro" value="H410"><span class="cat bgB">Smart LAC H410</span></label></li>
+              <li><label><input type="checkbox" name="pro" value="HPU-1000"><span class="cat bgB">Smart LAC HPU-1000</span></label></li>
+              <li><label><input type="checkbox" name="pro" value="HPU-500SET"><span class="cat bgB">Smart LAC HPU-500SET</span></label></li>
+            </ul>
+          </dd>
+        </dl>
+        <!-- <button type="submit" class="more bgW">この条件で検索する</button> -->
+      </form>
+    </div>
+  </section>
+
+  <section class="catalog-menu">
+    <div class="containers">
+
+      <a href="#" class="flex aiC card list_item" data-aim='["materials"]' data-pro='["HPU-1000"]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">製品紹介資料</span>
+            <span class="cat bgB">Smart LAC HPU-1000</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["catalog", "cad"]' data-pro='["H410"]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">カタログ</span>
+            <span class="cat">CADデータ</span>
+            <span class="cat bgB">Smart LAC H410</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["catalog", "cad"]' data-pro='["HPU-500SET"]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">カタログ</span>
+            <span class="cat">CADデータ</span>
+            <span class="cat bgB">Smart LAC HPU-500SET</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["catalog", "cad"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">カタログ</span>
+            <span class="cat">CADデータ</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["instructions"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">取扱説明書</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["guidance","technical"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">ガイダンス</span>
+            <span class="cat">テクニカルガイド</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["cad"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">CADデータ</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["catalog"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">カタログ</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["cad"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">CADデータ</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["cad"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">CADデータ</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+
+      <a href="#" class="flex aiC card list_item" data-aim='["guidance"]' data-pro='[""]'>
+        <figure class="card__img"><img src="/assets/img/whitepaper/img-card01.jpg" alt=""></figure>
+        <summary class="card__box">
+          <div class="flex fS grid__card--cat">
+            <span class="cat">ガイダンス</span>
+            <span class="cat">サンプルプログラム/USBドライバ</span>
+          </div>
+          <h2 class="card__box--ttl">資料タイトルが入ります。</h2>
+          <h3 class="card__box--txt">リード文が入ります。</h3>
+          <div class="more bgY">資料をダウンロード</div>
+        </summary>
+      </a>
+      
+    </div>
+  </section>
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">トップ</a></li>
+        <li>製品資料</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,48 @@
+@use "../1-tools/vars";
+@use "../1-tools/mixins";
+/*
+  ----------------
+  ユーティリティー
+  ----------------
+*/
+
+.container {
+  @include mixins.container();
+}
+
+.clearfix {
+  @include mixins.clearfix();
+}
+
+/*
+  ----------------
+  レスポンシブ用のユティリティー
+  ----------------
+*/
+
+.sp-only {
+  @media #{vars.$pc} {
+    display: none !important;
+  }
+}
+
+
+.pc-only {
+  @media #{vars.$sp} {
+    display: none !important;
+  }
+}
+
+.hsp-only {
+  @media #{vars.$h-pc} {
+    display: none !important;
+  }
+}
+
+
+.hpc-only {
+  @media #{vars.$h-sp} {
+    display: none !important;
+  }
+}
+

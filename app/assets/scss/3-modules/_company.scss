@@ -1,0 +1,72 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  company
+  ----------------
+*/
+
+.company {
+  
+  .hero-m {
+    background: url("../img/company/bg-hero.webp") 50% / cover no-repeat;
+  }
+
+  .intro {
+    background: url("../img/company/bg-intro.webp") 50% / cover no-repeat;
+    text-align: center;
+  }
+
+  .history {
+    
+    &__desc {
+      border: 1px solid #DDDDDD;
+      dt,dd {
+        padding: 15px 30px;
+        border-bottom: 1px solid #DDDDDD;
+        @media #{vars.$sp} {
+          padding: 5px 15px;
+        }
+      }
+      dt {
+        width: 23%;
+        font-size: 20px;
+        font-weight: 700;
+        border-right: 1px solid #ddd;
+        background: #F3F4F9;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        @media #{vars.$sp} {
+          width: 100%;
+          font-size: 16px;
+          border-right: 0;
+        }
+        &:last-of-type {
+          border-bottom: 0;
+        }
+      }
+      dd {
+        width: calc(100% - 23%);
+        line-height: 2;
+        @media #{vars.$sp} {
+          width: 100%;
+        }
+        &:last-of-type {
+          border-bottom: 0;
+        }
+        a {
+          color: #1A0DAB;
+          text-decoration: underline;
+          &:hover {
+            opacity: 1;
+            text-decoration: none;
+          }
+        }
+      }
+    }
+  }
+
+}
+

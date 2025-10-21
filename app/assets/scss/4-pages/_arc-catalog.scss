@@ -1,0 +1,23 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  arc-whitepaper
+  ----------------
+*/
+
+.arc-catalog {
+
+  .hero-m {
+    background: url("../img/catalog/bg-hero.webp") 80% 50% / cover no-repeat;
+  }
+
+  .catalog-menu {
+    .cat {
+      margin-bottom: 10px;
+      @media #{vars.$sp} {
+        margin-bottom: 5px;
+      }
+    }
+  }
+
+}

@@ -1,0 +1,56 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  lps-cost
+  ----------------
+*/
+
+.lps-cost {
+  
+  .hero-b {
+    background: url("../img/lps-cost/bg-hero.webp") 50% / cover no-repeat;
+  }
+
+  .hero-b__box--sub {
+    font-size: 20px;
+    padding-bottom: 0;
+    border-bottom: 0;
+    @media #{vars.$sp} {
+      font-size: 16px;
+    }
+  }
+
+  .solution {
+    background-image: url("../img/common/deco-t.svg"), url("../img/common/deco-b.svg");
+    background-position: right top, left bottom;
+    background-repeat: no-repeat, no-repeat;
+    background-color: #004098;
+  }
+
+  .series {
+    background: linear-gradient(to bottom, #DADDE3, #F3F4F7);
+    .ttl-secondary.non {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .card__wrap {
+      width: calc(75% / 2 - 20px);
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+    }
+    &__note {
+      width: 75%;
+      margin: 20px auto 0;
+      font-size: 14px;
+      @media #{vars.$sp} {
+        width: 100%;
+        font-size: 12px;
+        margin: 15px auto 0;
+      }
+    }
+  }
+  
+}
